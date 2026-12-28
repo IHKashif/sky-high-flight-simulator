@@ -43,7 +43,7 @@ Phones and tablets get a thumb stick and a power slider. Gamepads work too.
 
 ## Playing it well
 
-It runs in current versions of Chrome, Edge, Firefox and Safari. A dedicated graphics card is best. The game picks a detail level for your device and lowers it if things get slow, and you can also set it in the menu. If the menu says no graphics card is in use, turn on graphics acceleration in your browser settings.
+Tested in Chrome on Windows. Other current browsers should work but have not been checked. A dedicated graphics card is best. The game picks a detail level for your device and lowers it if things get slow, and you can also set it in the menu. If the menu says no graphics card is in use, turn on graphics acceleration in your browser settings.
 
 ## About the project
 
