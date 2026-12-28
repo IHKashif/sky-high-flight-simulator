@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Sky-High flight simulator</title>
-<meta name="description" content="Sky-High is an open-world 3D flight simulator in the browser. You take off from a coastal runway or from the water in a red and cream floatplane with real flight physics, fly over islands with mountains, a volcano, a harbour city, forests and flocks of birds, then land on the runway or glide down onto the sea. Realistic look with clouds, mist, reflections and a day and night cycle. A small flight simulator with assisted and realistic controls, nine landmarks and ring courses.">
-<meta property="og:title" content="Sky-High flight simulator"><meta property="og:description" content="Take off from the runway or the sea, explore six islands, and bring it home. Plays in your browser."><meta property="og:image" content="https://ihkashif.github.io/sky-high-flight-simulator/screenshot.jpg"><meta property="og:type" content="website">
+<meta name="description" content="Sky-High is a 3D flight simulator in the browser. A tribute to Rome: fly a floatplane over the real city at true size, with 92,000 buildings, its monuments, traffic, people and seasons.">
+<meta property="og:title" content="Sky-High: Rome"><meta property="og:description" content="A tribute to Rome. Fly over the real city at true size, in your browser."><meta property="og:image" content="https://ihkashif.github.io/sky-high-flight-simulator/rome.jpg"><meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
 <style>
@@ -21,6 +21,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 #menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(20px,5vw,64px);background:linear-gradient(90deg,#06202bd0,#06202b80 45%,#06202b00 75%);z-index:5;overflow:auto}
 #menu h1{font-size:clamp(44px,9vw,92px);line-height:1;margin:auto 0 8px;letter-spacing:-.02em}
 #menu p{margin:0 0 20px;max-width:30em;font-size:17px}
+#menu #city{margin:0 0 14px;font-size:22px;line-height:1.35}#city span{display:block;font-size:16px}.flag{display:inline-block;width:1.45em;height:.95em;border-radius:2px;vertical-align:-.08em;margin-left:.2em;background:linear-gradient(90deg,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}
 #go{background:var(--red);font-weight:700;font-size:19px;padding:12px 34px;min-width:190px}#go:disabled{background:#0b2530;cursor:default}
 #bar{height:4px;width:190px;background:#ffffff30;margin-top:10px;border-radius:2px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#fff}
 .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 22px;max-width:min(620px,100%);margin:20px 0 0;padding:0;list-style:none;font-size:14px}
@@ -28,48 +29,74 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 .opt{max-width:640px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:18px;font-size:14px}.opt label{display:flex;gap:8px;align-items:center;min-height:44px}
 .opt select,.opt input[type=range]{accent-color:var(--red);font:16px B612,sans-serif}.opt select{background:#0b2530;color:#fff;border:1px solid #ffffff50;border-radius:8px;padding:8px}
 .opt input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
-#menu #gpu{font-size:13px;margin:14px 0 0;opacity:.85}#menu #gpu.bad{background:var(--red);padding:10px 14px;border-radius:8px;opacity:1;font-size:15px}
+#menu #credit{font-size:13px;margin:6px 0 0;max-width:52em;opacity:.85}#menu #credit:empty,#credit2:empty{display:none}
+#menu #warn0{background:var(--red);padding:10px 14px;border-radius:8px;font-size:15px;margin:16px 0 0}
 .touch .kb,body:not(.touch) .tc{display:none}
+#trip{margin:0 0 20px;font-size:16px}#act{display:flex;gap:12px;flex-wrap:wrap}#cog{background:#0b2530;border:1px solid #ffffff60;font-size:17px;padding:12px 24px}
+#set{position:fixed;inset:0;z-index:6;overflow:auto;padding:clamp(20px,5vw,64px);background:#06202b}#set[hidden]{display:none}#set h2{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 18px}#set h3{font-size:18px;margin:0 0 6px}
+#set .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px 44px;max-width:960px;margin-bottom:30px}#set label{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px}#set select,#set input[type=range]{accent-color:var(--red);font:16px B612,sans-serif}#set select{background:#0b2530;color:#fff;border:1px solid #ffffff50;border-radius:8px;padding:8px}#set input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}#set .keys{max-width:960px;margin-top:4px;font-size:15px}
+#set #gpu{font-size:14px;margin:8px 0 0}#foot{position:sticky;bottom:calc(-1*clamp(20px,5vw,64px));padding:16px 0;background:#06202b;margin-top:12px}#back{background:var(--red);font-weight:700;font-size:18px;padding:10px 32px}
 </style>
 <section id="menu"><h1 class="sh">Sky-High</h1>
-<p class="sh">A floatplane with wheels, six islands and nowhere to be. Take off from the runway or the sea, find nine landmarks, then bring it home or glide down onto the water.</p>
-<div><button id="go" disabled>Raising islands</button><div id="bar"><i></i></div></div>
-<ul class="keys kb"><li><b>Shift</b> more power</li><li><b>X</b> less power</li><li><b>S / W</b> nose up, down</li><li><b>A / D</b> bank, steer</li><li><b>Q / E</b> rudder</li><li><b>F</b> flaps</li><li><b>G</b> wheels</li><li><b>Space</b> brakes</li><li><b>R</b> start again</li><li><b>C</b> camera</li><li><b>T</b> time of day</li><li><b>M</b> map</li><li><b>V</b> sound</li><li><b>H</b> hide display</li><li><b>1 / 2</b> trim (realistic)</li><li><b>Esc</b> pause</li></ul>
+<p class="sh" id="city"><b>Rome</b> <i class="flag" role="img" aria-label="Italian flag"></i><span>My tribute to Rome, a city I called home. Ilhamul Huq</span></p>
+<p class="sh" id="blurb"></p>
+<div class="opt" id="trip"><label>City <select id="mapsel"></select></label><label>Season <select id="seas"></select></label><label>Time of day <select id="tod"></select></label></div>
+<div id="act"><button id="go" disabled>Loading</button><button id="cog" type="button">Settings</button></div><div id="bar"><i></i></div>
+<p id="warn0" hidden></p><p id="credit"></p></section>
+<section id="set" hidden aria-label="Settings"><h2>Settings</h2>
+<div class="cols">
+<div><h3>Flying</h3>
+<label>Controls <select id="real"><option value="0">Assisted</option><option value="1">Realistic</option></select></label>
+<label>Start <select id="from"><option value="runway">On the runway</option><option value="water">On the water</option><option value="approach">Landing practice</option><option value="air">In the air</option></select></label>
+<label><input id="tips" type="checkbox"> Instructor</label>
+<label><input id="inv" type="checkbox"> Swap nose up and down</label></div>
+<div><h3>Sound</h3>
+<label><input id="vo" type="checkbox"> Voices</label>
+<label><input id="su" type="checkbox"> Subtitles</label></div>
+<div><h3>Picture</h3>
+<label>Detail <select id="ql"><option value="auto">Automatic</option><option value="low">Low</option><option value="med">Medium</option><option value="high">High</option></select></label>
+<label>Exact time <input id="hour" type="range" min="0" max="24" step="0.05" value="17.35"></label>
+<label><input id="cyc" type="checkbox"> Let time pass</label>
+<p id="gpu"></p></div>
+</div>
+<h3>Keys</h3>
+<ul class="keys kb"><li><b>Shift</b> more power</li><li><b>X</b> less power</li><li><b>S / W</b> nose up, down</li><li><b>A / D</b> bank, steer</li><li><b>Q / E</b> rudder</li><li><b>F</b> flaps</li><li><b>G</b> wheels</li><li><b>Space</b> brakes</li><li><b>R</b> start again</li><li><b>C</b> camera</li><li><b>T</b> time of day</li><li><b>M</b> map</li><li><b>O</b> super slow motion</li><li><b>N</b> season</li><li><b>V</b> sound</li><li><b>H</b> hide display</li><li><b>1 / 2</b> trim nose down, up</li><li><b>Esc</b> pause</li></ul>
 <ul class="keys tc"><li>Left thumb steers: pull down to raise the nose</li><li>Right slider is engine power</li><li>Drag the sky to look around</li></ul>
-<div class="opt"><label>Start <select id="from"><option value="runway">On the runway</option><option value="water">On the water</option><option value="approach">Landing practice</option><option value="air">In the air</option></select></label><label>Flying <select id="real"><option value="0">Assisted</option><option value="1">Realistic</option></select></label><label><input id="tips" type="checkbox"> Instructor</label><label><input id="mb" type="checkbox"> Motion blur</label><label>Time <input id="hour" type="range" min="0" max="24" step="0.05" value="17.35"></label><label><input id="cyc" type="checkbox"> Let time pass</label><label><input id="inv" type="checkbox"> Swap nose up and down</label><label>Detail <select id="ql"><option value="auto">Automatic</option><option value="low">Low</option><option value="med">Medium</option><option value="high">High</option></select></label></div>
-<p id="gpu"></p></section>
+<div id="foot"><button id="back" type="button">Done</button></div></section>
+
 
 <style>
 #hud{position:fixed;inset:0;pointer-events:none;z-index:3}#hud>*{position:absolute}
+#names{inset:0;overflow:hidden}#names div{position:absolute;left:0;top:0;white-space:nowrap;font-weight:700;text-shadow:0 0 6px #001018,0 1px 3px #001018}#names .d0{font-size:18px}#names .d1{font-size:14px;font-weight:400}#names .st{font-size:13px;background:#1f5fa8;padding:1px 9px;border-radius:4px;text-shadow:none}#names .eat{font-size:13px;font-weight:400;font-style:italic}#names .lm{font-size:15px;color:#ffe3b0}
 #cmp{top:12px;left:50%;transform:translateX(-50%);width:min(460px,calc(100% - 150px));height:52px}
 #air{left:24px;bottom:22px;display:flex;gap:26px;align-items:flex-end}#air div{line-height:1.1}#air b{font-size:34px;font-variant-numeric:tabular-nums;display:block}#air span{font-size:13px}
 #thr{width:6px;height:62px;background:#ffffff40;border-radius:3px;position:relative;overflow:hidden}#thr i{position:absolute;inset:auto 0 0;background:#fff}
 #map{right:18px;bottom:18px;width:150px;height:150px;border-radius:50%;pointer-events:auto;cursor:pointer;box-shadow:0 0 0 3px #fff}
 #goal{top:16px;left:20px;font-size:14px;line-height:1.45;max-width:230px}#goal b{display:block;font-size:17px}
 #say{left:50%;top:21%;transform:translateX(-50%);text-align:center;width:min(90%,560px);opacity:0;transition:opacity .5s}#say b{display:block;font-size:clamp(24px,4.4vw,38px);line-height:1.1}
-#pz{right:18px;top:12px;pointer-events:auto;background:#06202b90;padding:0 16px;font-size:14px}
+#sub{left:50%;bottom:26px;transform:translateX(-50%);width:max-content;max-width:min(560px,calc(100% - 860px));text-align:center;opacity:0;transition:opacity .4s;line-height:1.35}#sub b{display:block;font-size:17px}#sub span{font-size:15px}#sub i{display:block;font-size:13px;font-style:normal;color:#ffe3b0}#slo{right:118px;top:12px;line-height:44px;font-size:14px;font-weight:700;color:#ffe3b0}#pz{right:18px;top:12px;pointer-events:auto;background:#06202b90;padding:0 16px;font-size:14px}
 #stick,.tb{pointer-events:auto;touch-action:none}#stick{left:22px;bottom:22px;width:136px;height:136px;border-radius:50%;background:#06202b55;box-shadow:inset 0 0 0 2px #ffffff80}#stick i{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:#ffffffd0}
 .tb{width:74px;height:46px;background:#06202b90;font-size:14px;padding:0}#tsl{right:16px;bottom:22px;width:58px;height:190px;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 0 2px #ffffff70}#tsl i{position:absolute;inset:auto 0 0;background:var(--red)}#tsl em{position:absolute;inset:auto 0 8px;text-align:center;font-style:normal;font-size:13px}
 #bb{right:84px;bottom:22px}#fb{right:84px;bottom:76px}#gb{right:84px;bottom:130px}#cam{right:84px;bottom:184px}#rb{right:16px;bottom:222px;width:58px;font-size:13px}#yl{left:22px;bottom:166px;width:64px}#yr{left:94px;bottom:166px;width:64px}
-#air b.low{color:#ffb39f}#cfg span{display:block;font-size:14px;line-height:1.5}
+#air b.low{color:#ffb39f}#cfg span{display:block;font-size:14px;line-height:1.5;white-space:nowrap}#cfg #tr.on{font-weight:700;color:#ffe3b0}
 #hud.down>:not(#say):not(#tip):not(#pz){visibility:hidden}#rwm{left:0;top:0}#rwm i{position:absolute;left:-13px;top:-9px;width:26px;height:18px;border:2px solid #fff;border-radius:3px}#rwm span{position:absolute;left:20px;top:-12px;white-space:nowrap;font-size:14px}
 #warn{left:50%;bottom:150px;transform:translateX(-50%);background:var(--red);padding:8px 18px;border-radius:8px;font-weight:700;text-shadow:none;max-width:calc(100% - 32px);text-align:center}
 #tip{left:50%;bottom:100px;transform:translateX(-50%);background:#06202bc0;padding:8px 18px;border-radius:8px;text-shadow:none;text-align:center;max-width:min(520px,calc(100% - 32px))}
-.touch #warn{bottom:auto;top:calc(31% + 90px)}.touch #tip{bottom:auto;top:calc(31% + 90px);width:max-content}.touch #warn:not([hidden])~#tip{display:none}
+.touch #warn{bottom:auto;top:calc(31% + 90px)}.touch #tip{bottom:auto;top:calc(31% + 90px);width:max-content}.touch #warn:not([hidden])~#tip{display:none}.touch #sub{bottom:240px;max-width:calc(100% - 40px)}#sm{right:16px;bottom:276px;width:58px;font-size:13px}@media(max-width:1300px){#sub{max-width:min(560px,calc(100% - 40px));bottom:200px}}
 body:not(.touch) :is(#stick,.tb){display:none}
 .touch #air{left:20px;top:92px;bottom:auto;gap:18px}.touch #air b{font-size:21px}.touch #air span{font-size:13px}.touch #cfg{display:none}.touch #thr{height:40px}.touch #map{top:66px;bottom:auto;width:96px;height:96px}.touch #cmp{width:calc(100% - 210px);left:20px;transform:none}.touch #goal{top:148px}.touch #say{top:31%}
 @media(max-width:620px){#goal{top:70px}#air{gap:16px}#air b{font-size:24px}#map{width:104px;height:104px}.touch #air b{font-size:19px}.touch #air{gap:12px}}
 @media(max-height:480px){.touch #yl{left:170px;bottom:76px}.touch #yr{left:170px;bottom:22px}.touch #rb{right:112px;bottom:auto;top:12px;width:74px}.touch #cmp{width:calc(100% - 330px)}.touch #say b{font-size:24px}.touch #say{top:24%}.touch #tip,.touch #warn{top:calc(24% + 62px)}}
-#big{position:fixed;inset:0;z-index:4;display:grid;place-items:center;background:#06202bd8;padding:16px}#big canvas{width:min(92vw,82vh);height:auto;border-radius:6px}#big p{margin:10px 0 0;font-size:14px;text-align:center}
+#big{position:fixed;inset:0;z-index:4;display:grid;place-items:center;background:#06202bd8;padding:16px}#big canvas{width:min(92vw,82vh);height:auto;border-radius:6px}#big>div{width:min(92vw,82vh)}#big p{margin:10px 0 0;font-size:14px;text-align:center}
 #err{position:fixed;inset:auto 16px 16px;z-index:9;background:#fff;color:#111;padding:14px 18px;border-radius:8px}
 </style>
 <div id="hud" class="sh" hidden>
-<canvas id="cmp"></canvas><div id="goal"></div><button id="pz">Pause</button><div id="say" role="status"></div>
-<div id="air"><div id="thr"><i></i></div><div><b id="spd">0</b><span>km/h</span></div><div><b id="alt">0</b><span>m high</span></div><div><b id="vs">0</b><span>m/s climb</span></div><div id="cfg"><span id="gr"></span><span id="fl"></span></div></div>
+<div id="names"></div><canvas id="cmp"></canvas><div id="goal"></div><button id="pz">Pause</button><div id="say" role="status"></div><div id="sub"></div><div id="slo" hidden>Slow motion</div>
+<div id="air"><div id="thr"><i></i></div><div><b id="spd">0</b><span>km/h</span></div><div><b id="alt">0</b><span>m high</span></div><div><b id="vs">0</b><span>m/s climb</span></div><div id="cfg"><span id="gr"></span><span id="fl"></span><span id="tr"></span></div></div>
 <div id="rwm" hidden><i></i><span></span></div><div id="warn" role="alert" hidden></div><div id="tip" hidden></div>
 <canvas id="map" title="Open map"></canvas>
-<div id="stick"><i></i></div><button class="tb" id="yl">Left</button><button class="tb" id="yr">Right</button><button class="tb" id="bb">Brake</button><button class="tb" id="gb">Wheels</button><button class="tb" id="fb">Flaps</button><button class="tb" id="cam">Camera</button><button class="tb" id="rb">Restart</button><div class="tb" id="tsl"><i></i><em>Power</em></div></div>
-<div id="big" hidden><div><canvas id="bm"></canvas><p>Click or press M to close</p></div></div>
+<div id="stick"><i></i></div><button class="tb" id="yl">Left</button><button class="tb" id="yr">Right</button><button class="tb" id="bb">Brake</button><button class="tb" id="gb">Wheels</button><button class="tb" id="fb">Flaps</button><button class="tb" id="cam">Camera</button><button class="tb" id="rb">Restart</button><button class="tb" id="sm">Slow</button><div class="tb" id="tsl"><i></i><em>Power</em></div></div>
+<div id="big" hidden><div><canvas id="bm"></canvas><p>Click or press M to close</p><p id="credit2"></p></div></div>
 <div id="err" hidden></div>
 <script type="module" src="game.js"></script>
 </body></html>

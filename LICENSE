@@ -12,7 +12,9 @@ whole or in part.
 Rights that GitHub's Terms of Service give to other GitHub users for content in a
 public repository, such as viewing and forking it on GitHub, are not affected.
 
-Third-party components keep their own licences. See NOTICE.md.
+Third-party components keep their own licences. See NOTICE.md. The map data and
+voice files in docs/rome are not covered by this notice: their terms are in
+docs/rome/LICENSE-DATA.md.
 
 This game is provided "as is", without warranty of any kind. It is entertainment
 and must not be used for real flight training.

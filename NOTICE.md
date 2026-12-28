@@ -15,3 +15,15 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ## B612 typeface
 
 Loaded from Google Fonts. SIL Open Font License 1.1.
+
+## Rome map data
+
+Buildings, streets, rail lines and places: © OpenStreetMap contributors, under the Open Database License 1.0. Also Overture Maps Foundation and Microsoft building footprints. Heights: NASA SRTM through Terrain Tiles, and GHS-BUILT-H (European Commission, Joint Research Centre, CC BY 4.0). Full terms and changes made: [docs/rome/LICENSE-DATA.md](docs/rome/LICENSE-DATA.md).
+
+## Surface pictures
+
+Scanned plaster, stone, brick, roof tiles, cobbles, asphalt and grass from Poly Haven and ambientCG, both public domain (CC0 1.0). File list: [docs/rome/LICENSE-DATA.md](docs/rome/LICENSE-DATA.md).
+
+## Voices
+
+Computer-made speech; no real person is speaking. Italian, English and Arabic made with Supertonic 3 by Supertone Inc. (OpenRAIL-M). Bengali made with Coqui TTS (Apache 2.0).
