@@ -76,6 +76,10 @@ I am starting with the cities I have lived in.
 
 Tested in Chrome on Windows. Other current browsers should work but have not been checked. A dedicated graphics card is best. The game picks a detail level for your device and lowers it if things get slow, and you can also set it under **Settings**, with the controls, start position, voices and subtitles. If the menu says no graphics card is in use, turn on graphics acceleration in your browser settings.
 
+## Product documentation
+
+Planned and specified like any other product: the [product brief](product/product-brief.md), [requirements](product/requirements.md), [roadmap](product/roadmap.md), [test report](product/test-report.md), and [decisions and risks](product/decisions-and-risks.md). Each open item has a user story and acceptance criteria in the [issues](https://github.com/IHKashif/sky-high-flight-simulator/issues).
+
 ## About the project
 
 I set the concept, the flight behaviour and the look, tested each version, and built it with Claude as my coding partner.
