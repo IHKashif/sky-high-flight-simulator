@@ -4,7 +4,7 @@
 
 *My tribute to Rome, a city I called home.*
 
-A flight simulator that runs in the browser, with nothing to install. Fly a floatplane with wheels over the real Rome at true size.
+A flight simulator that runs in the browser, with nothing to install. Fly a floatplane, a camera drone or a racing drone over the real Rome at true size.
 
 ![Flying over the rooftops of Rome in the evening light](docs/rome.jpg)
 
@@ -12,10 +12,19 @@ A flight simulator that runs in the browser, with nothing to install. Fly a floa
 |---|---|---|
 | ![Villa Borghese under snow](docs/rome-snow.jpg) | ![The Tiber in autumn](docs/rome-river.jpg) | ![Piazza Navona from above, full of people](docs/rome-navona.jpg) |
 
+| The Vittoriano by drone | Viale Trastevere with its tram line |
+|---|---|
+| ![A drone in front of the Vittoriano](docs/rome-vittoriano.jpg) | ![Tram tracks in the middle of Viale Trastevere](docs/rome-street.jpg) |
+
+What is new: see the [changelog](CHANGELOG.md).
+
 ## The city
 
 - **The real city plan:** about 92,000 buildings on their true ground plans, the hills, the Tiber and its bridges, and 36 famous places to find, from the Palatine Hill and the Roman Forum to the Colossus of Constantine.
-- **Street life:** crowds in the squares, outdoor restaurant tables, laundry between the shutters, trams and trains on their real routes, city traffic and rows of parked cars.
+- **Street life:** crowds in the squares, outdoor restaurant tables, laundry between the shutters, footpaths, trams and trains on their real routes, and traffic that keeps its distance, with police cars and ambulances.
+- **Famous places to eat and shop:** 31 well-known restaurants, cafés and shops have their names over the door, and the main shopping streets are lined with shop windows. Their positions are approximate.
+- **Statues and fountains:** scanned sculptures stand in for the city's marble figures, and the big fountains run with moving water.
+- **Birds:** pigeons on the squares and seagulls near the river.
 - **City buses** on nine lines, stopping where people wait. Their routes are approximate.
 - **Small Roman details:** drinking fountains, newsstands and crossings placed from the map.
 - **Six seasons,** from spring blossom to November rain and a rare snow day.
@@ -24,36 +33,35 @@ A flight simulator that runs in the browser, with nothing to install. Fly a floa
 
 ## The flying
 
+- **Choose your aircraft:** a floatplane with wheels, a steady camera drone or a fast racing drone.
 - **Fly properly.** The plane stalls, glides, bounces on the water and needs a proper landing. Choose Assisted or Realistic controls.
-- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air.
+- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air. Drones take off from eleven places in the city.
 - **Race** two timed ring courses, and **change the time of day** from dawn to night.
-- **Get it wrong.** Ground, water, buildings and trees each end the flight in their own way.
+- **Get it wrong.** Ground, water, buildings and trees each end the flight in their own way, and drones can hit cars, lamps and café tables too.
 
 An on-screen instructor talks new pilots through their first flight.
 
 ## Controls
 
-| Action | Keyboard |
-|---|---|
-| Power up / down | Shift / X |
-| Nose up / down | S / W |
-| Bank and steer | A / D |
-| Rudder | Q / E |
-| Flaps | F |
-| Wheels up / down | G |
-| Brakes | Space |
-| Camera | C |
-| Time of day | T |
-| Trim nose down / up | 1 / 2 |
-| Season | N |
-| Super slow motion | O |
-| Sound | V |
-| Map | M |
-| Start again | R |
+The same keys steer the plane and the drones. W A S D work like the arrow keys.
+
+| Keys | Plane | Drones |
+|---|---|---|
+| Up / Down | More power, less power (brakes on the ground) | Forward, back |
+| Left / Right | Turn | Move left, right |
+| Shift / X | Climb, descend | Climb, sink |
+| Space | Full power while held | Faster |
+| Q / E | Rudder | Turn |
+| 1 / 2 | Trim nose down, up | Tilt the camera |
+| F, G | Flaps, wheels | |
+| O | Super slow motion | |
+| B | | Take a photo |
+
+**For both:** C camera, R start again, M map, T time of day, N season, V sound, H hide the display, Esc pause.
 
 Phones and tablets get a thumb stick and a power slider. Gamepads work too.
 
-**First flight:** hold Shift for full power, ease back with S at about 115 km/h, then press G to raise the wheels. Wheels **down** for the runway, **up** for water.
+**First flight:** hold the Up arrow for full power, hold Shift at about 115 km/h to lift off, then press G to raise the wheels. Wheels **down** for the runway, **up** for water.
 
 ## Cities
 
@@ -78,4 +86,4 @@ This repository holds the playable build. The source is not published here. If y
 
 Copyright © 2026 Ilhamul Huq. All rights reserved. You are welcome to play the game and share the link. Copying, modifying or republishing it needs written permission. See [LICENSE](LICENSE), and [NOTICE](NOTICE.md) for third-party credits.
 
-The map data in `docs/rome` is separate and keeps its own open licence. © OpenStreetMap contributors, Overture Maps Foundation and Microsoft. Building heights are partly estimates. Surface pictures are public domain, from Poly Haven and ambientCG. All voices are computer-made.
+The map data in `docs/rome` is separate and keeps its own open licence. © OpenStreetMap contributors, Overture Maps Foundation and Microsoft. Building heights are partly estimates. Surface pictures are public domain, from Poly Haven and ambientCG. Statue scans are by Three D Scans. All voices are computer-made.

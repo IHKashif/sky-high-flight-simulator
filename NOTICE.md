@@ -24,6 +24,10 @@ Buildings, streets, rail lines and places: © OpenStreetMap contributors, under 
 
 Scanned plaster, stone, brick, roof tiles, cobbles, asphalt and grass from Poly Haven and ambientCG, both public domain (CC0 1.0). File list: [docs/rome/LICENSE-DATA.md](docs/rome/LICENSE-DATA.md).
 
+## Statues
+
+Based on scans of museum sculptures from the Three D Scans project, http://threedscans.com, in the lighter form prepared by Keijiro Takahashi, https://github.com/keijiro/ThreeDScans. The project states that the models are not copyrighted. The horses, riders and chariots are original models made for this game.
+
 ## Voices
 
 Computer-made speech; no real person is speaking. Italian, English and Arabic made with Supertonic 3 by Supertone Inc. (OpenRAIL-M). Bengali made with Coqui TTS (Apache 2.0).

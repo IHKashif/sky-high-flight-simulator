@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Sky-High flight simulator</title>
-<meta name="description" content="Sky-High is a 3D flight simulator in the browser. A tribute to Rome: fly a floatplane over the real city at true size, with 92,000 buildings, its monuments, traffic, people and seasons.">
+<meta name="description" content="Sky-High is a 3D flight simulator in the browser. A tribute to Rome: fly a floatplane or a drone over the real city at true size, with 92,000 buildings, its monuments, traffic, people and seasons.">
 <meta property="og:title" content="Sky-High: Rome"><meta property="og:description" content="A tribute to Rome. Fly over the real city at true size, in your browser."><meta property="og:image" content="https://ihkashif.github.io/sky-high-flight-simulator/rome.jpg"><meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
@@ -38,18 +38,19 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 #set #gpu{font-size:14px;margin:8px 0 0}#foot{position:sticky;bottom:calc(-1*clamp(20px,5vw,64px));padding:16px 0;background:#06202b;margin-top:12px}#back{background:var(--red);font-weight:700;font-size:18px;padding:10px 32px}
 </style>
 <section id="menu"><h1 class="sh">Sky-High</h1>
-<p class="sh" id="city"><b>Rome</b> <i class="flag" role="img" aria-label="Italian flag"></i><span>My tribute to Rome, a city I called home. Ilhamul Huq</span></p>
+<p class="sh" id="city"><b>Rome</b> <i class="flag" role="img" aria-label="Italian flag"></i></p>
 <p class="sh" id="blurb"></p>
-<div class="opt" id="trip"><label>City <select id="mapsel"></select></label><label>Season <select id="seas"></select></label><label>Time of day <select id="tod"></select></label></div>
+<div class="opt" id="trip"><label>Aircraft <select id="craft"><option value="plane">Floatplane</option><option value="drone">Camera drone</option><option value="racer">Racing drone</option></select></label><label class="dr">Take off from <select id="spot"></select></label><label>City <select id="mapsel"></select></label><label>Season <select id="seas"></select></label><label>Time of day <select id="tod"></select></label></div>
 <div id="act"><button id="go" disabled>Loading</button><button id="cog" type="button">Settings</button></div><div id="bar"><i></i></div>
 <p id="warn0" hidden></p><p id="credit"></p></section>
 <section id="set" hidden aria-label="Settings"><h2>Settings</h2>
 <div class="cols">
 <div><h3>Flying</h3>
 <label>Controls <select id="real"><option value="0">Assisted</option><option value="1">Realistic</option></select></label>
-<label>Start <select id="from"><option value="runway">On the runway</option><option value="water">On the water</option><option value="approach">Landing practice</option><option value="air">In the air</option></select></label>
+<label class="pl">Plane starts <select id="from"><option value="runway">On the runway</option><option value="water">On the water</option><option value="approach">Landing practice</option><option value="air">In the air</option></select></label>
 <label><input id="tips" type="checkbox"> Instructor</label>
-<label><input id="inv" type="checkbox"> Swap nose up and down</label></div>
+<label><input id="inv" type="checkbox"> Swap nose up and down</label>
+<label><input id="avoid" type="checkbox"> Drone avoids obstacles</label></div>
 <div><h3>Sound</h3>
 <label><input id="vo" type="checkbox"> Voices</label>
 <label><input id="su" type="checkbox"> Subtitles</label></div>
@@ -60,8 +61,15 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 <p id="gpu"></p></div>
 </div>
 <h3>Keys</h3>
-<ul class="keys kb"><li><b>Shift</b> more power</li><li><b>X</b> less power</li><li><b>S / W</b> nose up, down</li><li><b>A / D</b> bank, steer</li><li><b>Q / E</b> rudder</li><li><b>F</b> flaps</li><li><b>G</b> wheels</li><li><b>Space</b> brakes</li><li><b>R</b> start again</li><li><b>C</b> camera</li><li><b>T</b> time of day</li><li><b>M</b> map</li><li><b>O</b> super slow motion</li><li><b>N</b> season</li><li><b>V</b> sound</li><li><b>H</b> hide display</li><li><b>1 / 2</b> trim nose down, up</li><li><b>Esc</b> pause</li></ul>
+<h4>Floatplane</h4>
+<ul class="keys kb"><li><b>Left / Right</b> turn</li><li><b>Up</b> more power</li><li><b>Down</b> less power, brakes on the ground</li><li><b>Shift</b> climb</li><li><b>X</b> descend</li><li><b>Space</b> full power while held</li><li><b>Q / E</b> rudder</li><li><b>F</b> flaps</li><li><b>G</b> wheels</li><li><b>1 / 2</b> trim nose down, up</li><li><b>O</b> super slow motion</li></ul>
 <ul class="keys tc"><li>Left thumb steers: pull down to raise the nose</li><li>Right slider is engine power</li><li>Drag the sky to look around</li></ul>
+<h4>Drones</h4>
+<ul class="keys kb"><li><b>Up / Down</b> forward, back</li><li><b>Left / Right</b> move left, right</li><li><b>Shift</b> climb</li><li><b>X</b> sink</li><li><b>Space</b> faster</li><li><b>Q / E</b> turn</li><li><b>1 / 2</b> tilt the camera</li><li><b>Click</b> look with the mouse</li><li><b>Scroll</b> zoom in the drone's own view</li><li><b>B</b> take a photo</li></ul>
+<ul class="keys tc"><li>Left thumb moves the drone</li><li>Right slider climbs and sinks</li><li>Left and Right turn, drag to look around</li></ul>
+<h4>Both</h4>
+<ul class="keys kb"><li><b>C</b> camera</li><li><b>R</b> start again</li><li><b>M</b> map</li><li><b>T</b> time of day</li><li><b>N</b> season</li><li><b>V</b> sound</li><li><b>H</b> hide display</li><li><b>Esc</b> pause</li></ul>
+<p class="kb">W A S D work the same as the arrow keys.</p>
 <div id="foot"><button id="back" type="button">Done</button></div></section>
 
 
@@ -83,7 +91,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 #warn{left:50%;bottom:150px;transform:translateX(-50%);background:var(--red);padding:8px 18px;border-radius:8px;font-weight:700;text-shadow:none;max-width:calc(100% - 32px);text-align:center}
 #tip{left:50%;bottom:100px;transform:translateX(-50%);background:#06202bc0;padding:8px 18px;border-radius:8px;text-shadow:none;text-align:center;max-width:min(520px,calc(100% - 32px))}
 .touch #warn{bottom:auto;top:calc(31% + 90px)}.touch #tip{bottom:auto;top:calc(31% + 90px);width:max-content}.touch #warn:not([hidden])~#tip{display:none}.touch #sub{bottom:240px;max-width:calc(100% - 40px)}#sm{right:16px;bottom:276px;width:58px;font-size:13px}@media(max-width:1300px){#sub{max-width:min(560px,calc(100% - 40px));bottom:200px}}
-body:not(.touch) :is(#stick,.tb){display:none}
+body:not(.touch) :is(#stick,.tb){display:none}body.drone :is(#gb,#fb,#sm),body:not(.drone) .dr{display:none!important}#flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:4}#set h4{font-size:15px;margin:14px 0 2px;opacity:.85}
 .touch #air{left:20px;top:92px;bottom:auto;gap:18px}.touch #air b{font-size:21px}.touch #air span{font-size:13px}.touch #cfg{display:none}.touch #thr{height:40px}.touch #map{top:66px;bottom:auto;width:96px;height:96px}.touch #cmp{width:calc(100% - 210px);left:20px;transform:none}.touch #goal{top:148px}.touch #say{top:31%}
 @media(max-width:620px){#goal{top:70px}#air{gap:16px}#air b{font-size:24px}#map{width:104px;height:104px}.touch #air b{font-size:19px}.touch #air{gap:12px}}
 @media(max-height:480px){.touch #yl{left:170px;bottom:76px}.touch #yr{left:170px;bottom:22px}.touch #rb{right:112px;bottom:auto;top:12px;width:74px}.touch #cmp{width:calc(100% - 330px)}.touch #say b{font-size:24px}.touch #say{top:24%}.touch #tip,.touch #warn{top:calc(24% + 62px)}}
@@ -97,6 +105,6 @@ body:not(.touch) :is(#stick,.tb){display:none}
 <canvas id="map" title="Open map"></canvas>
 <div id="stick"><i></i></div><button class="tb" id="yl">Left</button><button class="tb" id="yr">Right</button><button class="tb" id="bb">Brake</button><button class="tb" id="gb">Wheels</button><button class="tb" id="fb">Flaps</button><button class="tb" id="cam">Camera</button><button class="tb" id="rb">Restart</button><button class="tb" id="sm">Slow</button><div class="tb" id="tsl"><i></i><em>Power</em></div></div>
 <div id="big" hidden><div><canvas id="bm"></canvas><p>Click or press M to close</p><p id="credit2"></p></div></div>
-<div id="err" hidden></div>
+<div id="flash"></div><div id="err" hidden></div>
 <script type="module" src="game.js"></script>
 </body></html>

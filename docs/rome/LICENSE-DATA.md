@@ -19,6 +19,9 @@ The files in `tex/` are scanned surfaces, resized and combined for the game. All
 - Poly Haven, https://polyhaven.com: Plastered Wall 03, Damaged Plaster, Clay Roof Tiles 02, Medieval Red Brick, Cobblestone Square
 - ambientCG, https://ambientcg.com: Travertine003, Asphalt025C, Ground037
 
+## Statues
+`statues.json` holds simplified versions of scans of museum sculptures from the Three D Scans project, http://threedscans.com, in the lighter form prepared by Keijiro Takahashi, https://github.com/keijiro/ThreeDScans. The project states that the models are not copyrighted. Heads and wings were combined or added for the game, so they stand in for Rome's own statues and are not scans of them. The horses, their riders and the chariots are our own models.
+
 ## Voices
 The files in `voices/` are computer-made speech. No real person is speaking.
 - Italian, English and Arabic: made with Supertonic 3 by Supertone Inc. (model licence: OpenRAIL-M, whose use restrictions also apply to this audio).
