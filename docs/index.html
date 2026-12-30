@@ -21,7 +21,7 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 #menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(20px,5vw,64px);background:linear-gradient(90deg,#06202bd0,#06202b80 45%,#06202b00 75%);z-index:5;overflow:auto}
 #menu h1{font-size:clamp(44px,9vw,92px);line-height:1;margin:auto 0 8px;letter-spacing:-.02em}
 #menu p{margin:0 0 20px;max-width:30em;font-size:17px}
-#menu #city{margin:0 0 14px;font-size:22px;line-height:1.35}#city span{display:block;font-size:16px}.flag{display:inline-block;width:1.45em;height:.95em;border-radius:2px;vertical-align:-.08em;margin-left:.2em;background:linear-gradient(90deg,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}
+#menu #city{margin:0 0 14px;font-size:22px;line-height:1.35}#city span{display:block;font-size:16px}.flag{display:inline-block;width:1.45em;height:.95em;border-radius:2px;vertical-align:-.08em;margin-left:.2em}.flag.it{background:linear-gradient(90deg,#008c45 33.3%,#f4f5f0 33.3% 66.6%,#cd212a 66.6%)}.flag.va{background:linear-gradient(90deg,#ffe000 50%,#fff 50%)}
 #go{background:var(--red);font-weight:700;font-size:19px;padding:12px 34px;min-width:190px}#go:disabled{background:#0b2530;cursor:default}
 #bar{height:4px;width:190px;background:#ffffff30;margin-top:10px;border-radius:2px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#fff}
 .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 22px;max-width:min(620px,100%);margin:20px 0 0;padding:0;list-style:none;font-size:14px}
@@ -32,22 +32,21 @@ button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2
 #menu #credit{font-size:13px;margin:6px 0 0;max-width:52em;opacity:.85}#menu #credit:empty,#credit2:empty{display:none}
 #menu #warn0{background:var(--red);padding:10px 14px;border-radius:8px;font-size:15px;margin:16px 0 0}
 .touch .kb,body:not(.touch) .tc{display:none}
-#trip{margin:0 0 20px;font-size:16px}#act{display:flex;gap:12px;flex-wrap:wrap}#cog{background:#0b2530;border:1px solid #ffffff60;font-size:17px;padding:12px 24px}
+#trip{margin:0 0 20px;font-size:16px}#trip label{white-space:nowrap}#act{display:flex;gap:12px;flex-wrap:wrap}#cog{background:#0b2530;border:1px solid #ffffff60;font-size:17px;padding:12px 24px}
 #set{position:fixed;inset:0;z-index:6;overflow:auto;padding:clamp(20px,5vw,64px);background:#06202b}#set[hidden]{display:none}#set h2{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 18px}#set h3{font-size:18px;margin:0 0 6px}
 #set .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px 44px;max-width:960px;margin-bottom:30px}#set label{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px}#set select,#set input[type=range]{accent-color:var(--red);font:16px B612,sans-serif}#set select{background:#0b2530;color:#fff;border:1px solid #ffffff50;border-radius:8px;padding:8px}#set input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}#set .keys{max-width:960px;margin-top:4px;font-size:15px}
 #set #gpu{font-size:14px;margin:8px 0 0}#foot{position:sticky;bottom:calc(-1*clamp(20px,5vw,64px));padding:16px 0;background:#06202b;margin-top:12px}#back{background:var(--red);font-weight:700;font-size:18px;padding:10px 32px}
 </style>
 <section id="menu"><h1 class="sh">Sky-High</h1>
-<p class="sh" id="city"><b>Rome</b> <i class="flag" role="img" aria-label="Italian flag"></i></p>
+<p class="sh" id="city"><b id="cname">Rome</b> <i class="flag it" id="flag" role="img" aria-label="Flag of Italy"></i></p>
 <p class="sh" id="blurb"></p>
-<div class="opt" id="trip"><label>Aircraft <select id="craft"><option value="plane">Floatplane</option><option value="drone">Camera drone</option><option value="racer">Racing drone</option></select></label><label class="dr">Take off from <select id="spot"></select></label><label>City <select id="mapsel"></select></label><label>Season <select id="seas"></select></label><label>Time of day <select id="tod"></select></label></div>
+<div class="opt" id="trip"><label>Country <select id="country"></select></label><label>City <select id="town"></select></label><label>Launch spot <select id="spot"></select></label><label>Aircraft <select id="craft"></select></label><label>Season <select id="seas"></select></label><label>Time of day <select id="tod"></select></label></div>
 <div id="act"><button id="go" disabled>Loading</button><button id="cog" type="button">Settings</button></div><div id="bar"><i></i></div>
 <p id="warn0" hidden></p><p id="credit"></p></section>
 <section id="set" hidden aria-label="Settings"><h2>Settings</h2>
 <div class="cols">
 <div><h3>Flying</h3>
 <label>Controls <select id="real"><option value="0">Assisted</option><option value="1">Realistic</option></select></label>
-<label class="pl">Plane starts <select id="from"><option value="runway">On the runway</option><option value="water">On the water</option><option value="approach">Landing practice</option><option value="air">In the air</option></select></label>
 <label><input id="tips" type="checkbox"> Instructor</label>
 <label><input id="inv" type="checkbox"> Swap nose up and down</label>
 <label><input id="avoid" type="checkbox"> Drone avoids obstacles</label></div>

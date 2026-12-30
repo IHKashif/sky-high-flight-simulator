@@ -15,6 +15,10 @@
 | D9 | Cities in the order I lived in them after Rome | I can judge the result myself | Cologne, Brisbane, Chattogram |
 | D10 | Rebuild the great monuments before testing on more devices | They are what visitors look for first | The quality stories move back by one step |
 | D11 | Where sources disagree on a height, use the measured photograph and write it down | Published figures often differ or leave out what they measure from | Castel Sant'Angelo is 52 m, between the 48 m on the map and the 53 m measured |
+| D12 | Vatican City is a country of its own on the start page, for drones only | It is one, and small cities have no runway | The start page now asks for a country first |
+| D13 | The inside of St Peter's is left out | It is huge and would slow the game down | The effort went into the outside, the courtyards and the people |
+| D14 | Buses drive for themselves instead of following a timetable | The timetable made late buses jump ahead | Buses can now wait in a queue, like real ones |
+| D15 | Detailed trees only near the player | Every tree in detail would be too slow | Trees change softly to a simple shape at a distance |
 
 ## Risks
 

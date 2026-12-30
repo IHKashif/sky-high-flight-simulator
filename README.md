@@ -10,7 +10,7 @@ A flight simulator that runs in the browser, with nothing to install. Fly a floa
 
 | The Colosseum in the evening | St Peter's in the morning |
 |---|---|
-| ![The Colosseum in low evening light](docs/rome-colosseum.jpg) | ![St Peter's Basilica and its square](docs/rome-vatican.jpg) |
+| ![The Colosseum in low evening light](docs/rome-colosseum.jpg) | ![St Peter's Basilica during a papal audience](docs/rome-vatican.jpg) |
 
 | Castel Sant'Angelo and its bridge | The Trevi Fountain |
 |---|---|
@@ -19,6 +19,10 @@ A flight simulator that runs in the browser, with nothing to install. Fly a floa
 | The Vittoriano and Piazza Venezia | Viale Trastevere with its tram line |
 |---|---|
 | ![The Vittoriano seen from Piazza Venezia](docs/rome-vittoriano.jpg) | ![Tram tracks in the middle of Viale Trastevere](docs/rome-street.jpg) |
+
+| The Pinecone Courtyard in the Vatican | A bus in the historic centre | Late afternoon in Villa Borghese |
+|---|---|---|
+| ![The Pinecone Courtyard with its lawns and the great niche](docs/rome-pinecone.jpg) | ![A red city bus between old houses](docs/rome-bus.jpg) | ![Autumn trees beside the lake in Villa Borghese](docs/rome-trees.jpg) |
 
 | Snow over Villa Borghese | Autumn along the Tiber | Piazza Navona in slow motion |
 |---|---|---|
@@ -29,12 +33,14 @@ What is new: see the [changelog](CHANGELOG.md).
 ## The city
 
 - **The real city plan:** about 92,000 buildings on their true ground plans, the hills, the Tiber and its bridges, and 36 famous places to find, from the Palatine Hill and the Roman Forum to the Colossus of Constantine.
+- **Vatican City up close:** the Pinecone Courtyard, the Apostolic Palace, the gardens, and a papal audience with Swiss Guards and pilgrims.
 - **Great monuments at true size:** Vatican City, the Colosseum, the Pantheon inside and out, the Pyramid of Cestius, Castel Sant'Angelo, the Trevi Fountain, the Baths of Caracalla, the Vittoriano and the Campidoglio follow the real ground plans.
 - **Street life:** crowds in the squares, outdoor restaurant tables, laundry between the shutters, footpaths, trams and trains on their real routes, and traffic that keeps its distance, with police cars and ambulances.
 - **Famous places to eat and shop:** 31 well-known restaurants, cafés and shops have their names over the door, and the main shopping streets are lined with shop windows. Their positions are approximate.
 - **Statues and fountains:** scanned sculptures stand in for the city's marble figures, and the big fountains run with moving water.
 - **Birds:** pigeons on the squares and seagulls near the river.
-- **City buses** on nine lines, stopping where people wait. Their routes are approximate.
+- **City buses** on nine lines that respect one-way streets, wait at junctions and stop where people stand. Their routes are approximate.
+- **Trees with real leaves:** plane trees, umbrella pines and cypresses that change with the seasons.
 - **Small Roman details:** drinking fountains, newsstands and crossings placed from the map.
 - **Six seasons,** from spring blossom to November rain and a rare snow day.
 - **Light and bells:** dawn, midday, golden hour and night each look different, and church bells ring at the full hour.
@@ -45,7 +51,7 @@ What is new: see the [changelog](CHANGELOG.md).
 
 - **Choose your aircraft:** a floatplane with wheels, a steady camera drone or a fast racing drone.
 - **Fly properly.** The plane stalls, glides, bounces on the water and needs a proper landing. Choose Assisted or Realistic controls.
-- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air. Drones take off from 13 places in the city.
+- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air. Drones have 17 starting places in Rome and four in the Vatican.
 - **Race** two timed ring courses, and **change the time of day** from dawn to night.
 - **Get it wrong.** Ground, water, buildings and trees each end the flight in their own way, and drones can hit cars, lamps and café tables too.
 

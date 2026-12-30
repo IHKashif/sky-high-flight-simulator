@@ -1,6 +1,6 @@
 # Requirements
 
-Priority follows MoSCoW. The full user story and acceptance criteria are in the linked issue. Release 1 is the first Rome release and Release 2 the second, both on 29 December 2026. Release 3 followed on 30 December 2026.
+Priority follows MoSCoW. The full user story and acceptance criteria are in the linked issue. Release 1 is the first Rome release and Release 2 the second, both on 29 December 2026. Releases 3 and 4 followed on 30 December 2026.
 
 ## Flying
 
@@ -31,6 +31,8 @@ Priority follows MoSCoW. The full user story and acceptance criteria are in the 
 | C-09 | Chattogram | Should | Planned | [#28](https://github.com/IHKashif/sky-high-flight-simulator/issues/28) |
 | C-10 | Great monuments at true shape and size | Should | Done | [#40](https://github.com/IHKashif/sky-high-flight-simulator/issues/40) |
 | C-11 | Roman Forum, Palatine Hill and Spanish Steps at true shape and size | Should | Planned | [#41](https://github.com/IHKashif/sky-high-flight-simulator/issues/41) |
+| C-12 | Choose a country, a city and a place to start | Must | Done | [#42](https://github.com/IHKashif/sky-high-flight-simulator/issues/42) |
+| C-13 | Vatican City in detail, with its people | Should | Done | [#43](https://github.com/IHKashif/sky-high-flight-simulator/issues/43) |
 
 ## Life and atmosphere
 
@@ -43,6 +45,8 @@ Priority follows MoSCoW. The full user story and acceptance criteria are in the 
 | A-05 | Super slow motion | Could | Done | [#26](https://github.com/IHKashif/sky-high-flight-simulator/issues/26) |
 | A-06 | A light of its own for each time of day | Could | Done | [#2](https://github.com/IHKashif/sky-high-flight-simulator/issues/2) |
 | A-07 | Church bells | Could | Done | [#3](https://github.com/IHKashif/sky-high-flight-simulator/issues/3) |
+| A-08 | Trees with real branches and leaves up close | Should | Done | [#44](https://github.com/IHKashif/sky-high-flight-simulator/issues/44) |
+| A-09 | Buses and trams that follow real traffic rules | Must | Done | [#45](https://github.com/IHKashif/sky-high-flight-simulator/issues/45) |
 
 ## Quality
 

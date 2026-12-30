@@ -1,5 +1,37 @@
 # Changelog
 
+## 30 December 2026, fourth Rome release
+
+**A new start page**
+- Choose a country, then a city, then where to start. Vatican City is its own country, for drones only.
+- 17 places to start in Rome and four in the Vatican. You can fly from the Vatican into Rome.
+
+**Vatican City up close**
+- The Apostolic Palace, the Sistine Chapel, the Pinecone Courtyard and the sides of St Peter's.
+- A papal audience in the square, Swiss Guards, priests and pilgrims.
+- The gardens with their paths, arches and palms.
+
+**Trees**
+- Close trees now have real branches, bark and leaves: plane trees, umbrella pines and cypresses.
+- They follow the seasons, from blossom to bare winter twigs, and their shadows show the gaps between the leaves.
+
+**Buses and trams**
+- All nine bus lines are new. They respect one-way streets, so many take a different way back.
+- Buses stay in their lane, wait at junctions and no longer appear or jump ahead in view.
+- Trams change direction at the end of the line instead of vanishing.
+
+**Fixed**
+- Buses drove over footpaths, for example in Via Ostiense near the Pyramid.
+- A bridge near Marconi stood far too high, and some railways and bridge ends did not meet the ground.
+- Windows and roof edges floated beside some buildings.
+
+**Known limits**
+- The corner of a car can touch a turning bus for a moment, mostly near Piazza Venezia.
+- Buses can wait up to about a minute at Largo Argentina.
+- A car that blocks a bus for long is taken away, which you may see from a distance.
+- Parks take longer to draw than before. Choose Medium if they feel slow.
+- Restaurant positions, bus routes and many building heights are approximate.
+
 ## 30 December 2026, third Rome release
 
 **Great monuments rebuilt at true size**

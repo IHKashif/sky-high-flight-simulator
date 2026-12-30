@@ -23,11 +23,12 @@ These profiles are assumptions. They have not been checked with user research ye
 
 | Goal | Measure | Target | Today |
 |---|---|---|---|
-| Easy to start | Loading time in the test environment, High detail | 10 seconds or less | About 13 seconds ([#35](https://github.com/IHKashif/sky-high-flight-simulator/issues/35)) |
+| Easy to start | Loading time in the test environment, High detail | 10 seconds or less | About 16 seconds ([#35](https://github.com/IHKashif/sky-high-flight-simulator/issues/35)) |
 | Smooth to fly | Frames a second on the test laptop, Medium detail | 60 or more | Not measured for this release ([#34](https://github.com/IHKashif/sky-high-flight-simulator/issues/34)) |
 | Easy to learn | One set of keys for all aircraft | Yes | Reached ([#29](https://github.com/IHKashif/sky-high-flight-simulator/issues/29)) |
 | True to the city | Streets and building outlines from open map data | All | Reached for Rome |
 | Believable streets | Cars or scooters overlapping in the seven test districts | 0 | 0 ([#31](https://github.com/IHKashif/sky-high-flight-simulator/issues/31)) |
+| Believable buses | Buses appearing or jumping in view, nine test districts | 0 | 0 ([#45](https://github.com/IHKashif/sky-high-flight-simulator/issues/45)) |
 | Works for most visitors | Common browsers and phones tested | 5 | 1 ([#36](https://github.com/IHKashif/sky-high-flight-simulator/issues/36)) |
 
 ## Scope
