@@ -1,6 +1,6 @@
 # Requirements
 
-Priority follows MoSCoW. The full user story and acceptance criteria are in the linked issue. Release 1 is the first Rome release and Release 2 the second, both on 29 December 2026.
+Priority follows MoSCoW. The full user story and acceptance criteria are in the linked issue. Release 1 is the first Rome release and Release 2 the second, both on 29 December 2026. Release 3 followed on 30 December 2026.
 
 ## Flying
 
@@ -29,6 +29,8 @@ Priority follows MoSCoW. The full user story and acceptance criteria are in the 
 | C-07 | Cologne | Must | Planned | [#13](https://github.com/IHKashif/sky-high-flight-simulator/issues/13), [#14](https://github.com/IHKashif/sky-high-flight-simulator/issues/14) |
 | C-08 | Brisbane | Should | Planned | [#27](https://github.com/IHKashif/sky-high-flight-simulator/issues/27) |
 | C-09 | Chattogram | Should | Planned | [#28](https://github.com/IHKashif/sky-high-flight-simulator/issues/28) |
+| C-10 | Great monuments at true shape and size | Should | Done | [#40](https://github.com/IHKashif/sky-high-flight-simulator/issues/40) |
+| C-11 | Roman Forum, Palatine Hill and Spanish Steps at true shape and size | Should | Planned | [#41](https://github.com/IHKashif/sky-high-flight-simulator/issues/41) |
 
 ## Life and atmosphere
 
@@ -39,8 +41,8 @@ Priority follows MoSCoW. The full user story and acceptance criteria are in the 
 | A-03 | Traffic that keeps its distance, with police cars and ambulances | Must | Done | [#31](https://github.com/IHKashif/sky-high-flight-simulator/issues/31) |
 | A-04 | Busy districts, shopping streets, pigeons and seagulls | Should | Done | [#32](https://github.com/IHKashif/sky-high-flight-simulator/issues/32) |
 | A-05 | Super slow motion | Could | Done | [#26](https://github.com/IHKashif/sky-high-flight-simulator/issues/26) |
-| A-06 | A light of its own for each time of day | Could | Planned | [#2](https://github.com/IHKashif/sky-high-flight-simulator/issues/2) |
-| A-07 | Church bells | Could | Planned | [#3](https://github.com/IHKashif/sky-high-flight-simulator/issues/3) |
+| A-06 | A light of its own for each time of day | Could | Done | [#2](https://github.com/IHKashif/sky-high-flight-simulator/issues/2) |
+| A-07 | Church bells | Could | Done | [#3](https://github.com/IHKashif/sky-high-flight-simulator/issues/3) |
 
 ## Quality
 

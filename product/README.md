@@ -1,13 +1,13 @@
 # Sky-High: product documentation
 
-How Sky-High is planned, specified, tested and decided. Status: 29 December 2026.
+How Sky-High is planned, specified, tested and decided. Status: 30 December 2026.
 
 | Document | What it answers |
 |---|---|
 | [Product brief](product-brief.md) | Who it is for, what it should achieve, what is in and out of scope |
 | [Requirements](requirements.md) | What the game must do, with priority, status and a link to each user story |
 | [Roadmap](roadmap.md) | What comes next, in which order, and why |
-| [Test report](test-report.md) | What was tested for the second Rome release, and what was not |
+| [Test report](test-report.md) | What was tested for the third Rome release, and what was not |
 | [Decisions and risks](decisions-and-risks.md) | Choices made, open risks and assumptions |
 | [Changelog](../CHANGELOG.md) | What each release changed for players |
 

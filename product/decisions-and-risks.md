@@ -13,6 +13,8 @@
 | D7 | Publish the build, not the source | Protects the work and still lets people play | Source walkthroughs on request |
 | D8 | Statues from free museum scans | Real sculpted detail without cost | They stand in for Rome's own statues |
 | D9 | Cities in the order I lived in them after Rome | I can judge the result myself | Cologne, Brisbane, Chattogram |
+| D10 | Rebuild the great monuments before testing on more devices | They are what visitors look for first | The quality stories move back by one step |
+| D11 | Where sources disagree on a height, use the measured photograph and write it down | Published figures often differ or leave out what they measure from | Castel Sant'Angelo is 52 m, between the 48 m on the map and the 53 m measured |
 
 ## Risks
 

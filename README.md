@@ -8,19 +8,28 @@ A flight simulator that runs in the browser, with nothing to install. Fly a floa
 
 ![Flying over the rooftops of Rome in the evening light](docs/rome.jpg)
 
+| The Colosseum in the evening | St Peter's in the morning |
+|---|---|
+| ![The Colosseum in low evening light](docs/rome-colosseum.jpg) | ![St Peter's Basilica and its square](docs/rome-vatican.jpg) |
+
+| Castel Sant'Angelo and its bridge | The Trevi Fountain |
+|---|---|
+| ![Castel Sant'Angelo behind the bridge with the angels](docs/rome-castle.jpg) | ![The Trevi Fountain with its pool and steps](docs/rome-trevi.jpg) |
+
+| The Vittoriano and Piazza Venezia | Viale Trastevere with its tram line |
+|---|---|
+| ![The Vittoriano seen from Piazza Venezia](docs/rome-vittoriano.jpg) | ![Tram tracks in the middle of Viale Trastevere](docs/rome-street.jpg) |
+
 | Snow over Villa Borghese | Autumn along the Tiber | Piazza Navona in slow motion |
 |---|---|---|
 | ![Villa Borghese under snow](docs/rome-snow.jpg) | ![The Tiber in autumn](docs/rome-river.jpg) | ![Piazza Navona from above, full of people](docs/rome-navona.jpg) |
-
-| The Vittoriano by drone | Viale Trastevere with its tram line |
-|---|---|
-| ![A drone in front of the Vittoriano](docs/rome-vittoriano.jpg) | ![Tram tracks in the middle of Viale Trastevere](docs/rome-street.jpg) |
 
 What is new: see the [changelog](CHANGELOG.md).
 
 ## The city
 
 - **The real city plan:** about 92,000 buildings on their true ground plans, the hills, the Tiber and its bridges, and 36 famous places to find, from the Palatine Hill and the Roman Forum to the Colossus of Constantine.
+- **Great monuments at true size:** Vatican City, the Colosseum, the Pantheon inside and out, the Pyramid of Cestius, Castel Sant'Angelo, the Trevi Fountain, the Baths of Caracalla, the Vittoriano and the Campidoglio follow the real ground plans.
 - **Street life:** crowds in the squares, outdoor restaurant tables, laundry between the shutters, footpaths, trams and trains on their real routes, and traffic that keeps its distance, with police cars and ambulances.
 - **Famous places to eat and shop:** 31 well-known restaurants, cafés and shops have their names over the door, and the main shopping streets are lined with shop windows. Their positions are approximate.
 - **Statues and fountains:** scanned sculptures stand in for the city's marble figures, and the big fountains run with moving water.
@@ -28,6 +37,7 @@ What is new: see the [changelog](CHANGELOG.md).
 - **City buses** on nine lines, stopping where people wait. Their routes are approximate.
 - **Small Roman details:** drinking fountains, newsstands and crossings placed from the map.
 - **Six seasons,** from spring blossom to November rain and a rare snow day.
+- **Light and bells:** dawn, midday, golden hour and night each look different, and church bells ring at the full hour.
 - **Voices with subtitles:** fly low and hear Italian, English, Arabic and Bengali, depending on the district.
 - **Super slow motion** for watching the streets.
 
@@ -35,7 +45,7 @@ What is new: see the [changelog](CHANGELOG.md).
 
 - **Choose your aircraft:** a floatplane with wheels, a steady camera drone or a fast racing drone.
 - **Fly properly.** The plane stalls, glides, bounces on the water and needs a proper landing. Choose Assisted or Realistic controls.
-- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air. Drones take off from eleven places in the city.
+- **Start where you like:** at Urbe airfield, on the Tiber, in landing practice, or already in the air. Drones take off from 13 places in the city.
 - **Race** two timed ring courses, and **change the time of day** from dawn to night.
 - **Get it wrong.** Ground, water, buildings and trees each end the flight in their own way, and drones can hit cars, lamps and café tables too.
 
